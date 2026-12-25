@@ -1,0 +1,16 @@
+# 历史备份（cards.json 历次快照，仅留本地）
+cards.backup_before_*.json
+
+# 一次性模拟脚本与扫描产物
+_*.py
+_*.txt
+_deck_raw.json
+
+# 中间产物
+output.xlsx
+.output.ref/
+.workbuddy/tmp/
+
+# 工作日志仅提交长期记忆，日常日志留本地
+.workbuddy/memory/*.md
+!.workbuddy/memory/MEMORY.md

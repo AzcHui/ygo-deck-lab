@@ -1,0 +1,2 @@
+# 卡组文件固定 LF，避免客户端读取 CRLF 异常
+*.ydk text eol=lf
